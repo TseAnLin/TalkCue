@@ -1,6 +1,6 @@
 # TalkCue
 
-TalkCue 是一款幫你聽懂外語通話的 Mac App。開會或練習面試時，它會把對方說的話變成字幕，再翻成你選的語言。你也可以加入自己的筆記，讓它建議你怎麼回答。
+TalkCue 是一款 Mac 即時字幕與翻譯 App，可根據你的筆記或題庫提供回覆建議。
 
 **[使用 AI agent 安裝](#使用-ai-agent-安裝)** · [下載 DMG](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [English](README.md)
 

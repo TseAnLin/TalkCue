@@ -1,6 +1,6 @@
 # TalkCue
 
-TalkCue is a Mac app that helps you follow calls in another language. In a meeting or practice interview, it shows what people say as captions and translates them into the language you choose. Add your own notes and it can suggest a reply.
+TalkCue is a Mac app for live captions and translation, with reply suggestions based on your notes or Q&A.
 
 **[Install with a coding agent](#install-with-a-coding-agent)** · [Download DMG](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [繁體中文](README.zh-Hant.md)
 
