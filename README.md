@@ -1,32 +1,24 @@
 # TalkCue
 
-Live captions, translation, and reply suggestions for multilingual meetings and interview practice. Bring your own notes or Q&A.
+Read live captions and translations during calls on your Mac. Bring your own notes or Q&A for reply suggestions.
 
-**Requires an Apple Silicon Mac (M series) with macOS 27 or later.**
+**[Download the macOS preview (DMG)](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg)** · [繁體中文](README.zh-Hant.md)
 
-[Download the preview DMG](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [繁體中文](README.zh-Hant.md)
+Requires an Apple Silicon Mac (M series) with macOS 27 or later.
 
 ## Install
 
-### Download the DMG
+Open the DMG, drag **TalkCue** to **Applications**, and open it from there.
 
-1. Open the DMG and drag **TalkCue** to **Applications**.
-2. Open **TalkCue** from Applications.
-
-> **Unnotarized preview.** macOS may block the first launch. If you trust the download, try opening it once, then go to **System Settings → Privacy & Security → Open Anyway**. If your Mac does not show that option, try building from source. [Apple Support](https://support.apple.com/en-us/102445)
-
-### Build from source
-
-Install full Xcode with the macOS 27 SDK. Download and unzip the [source release](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip), then run this from the project folder.
-
-```sh
-zsh scripts/install.zsh
-```
-
-The script installs and opens `~/Applications/TalkCue.app`.
+> [!NOTE]
+> **Unnotarized preview.** If macOS blocks the first launch, verify where you downloaded it and follow Apple’s instructions. [Apple Support](https://support.apple.com/en-us/102445)
 
 <details>
-<summary>Copy a prompt for your coding agent</summary>
+<summary>Install from source with Terminal or a coding agent</summary>
+
+Install full Xcode with the macOS 27 SDK. Unzip the [source ZIP](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip) and run `zsh scripts/install.zsh` from the project folder. The script installs and opens `~/Applications/TalkCue.app`.
+
+Or paste this into a coding agent that can run commands on your Mac.
 
 ```text
 Install TalkCue on this Mac using the current source folder, or clone
@@ -39,37 +31,40 @@ security settings as they are and let me handle permission prompts.
 
 </details>
 
-## Try it in a minute
-
-Keep the input language set to English. Type a question at the bottom.
-
-| Try | Type this |
-| --- | --- |
-| **Built-in Q&A** | What is the goal of the pilot? |
-| **Meeting** · Add [Orion meeting notes](Examples/orion-meeting.md) | Who owns the Orion rollout, and what still needs approval? |
-| **Interview** · Add the [sample project profile](Examples/sample-profile.txt) | How did you test the Cedar barcode scanner? |
-
-Add sample files under **References → Add documents…**. Enable Apple Intelligence to try AI-generated replies.
-
-## Where to use TalkCue
-
-| Scenario | Audio source | What to bring |
-| --- | --- | --- |
-| **Google Meet** · Weekly call with an overseas team | The browser running Meet, such as Chrome | Project notes so you can check who owns a task or when it’s due. |
-| **Zoom** · Client demo or Q&A | Zoom Workplace, or the browser if you joined on the web | A product FAQ to help answer questions about features or pricing. |
-| **Microsoft Teams** · Project handoff | Microsoft Teams, or the browser if you joined on the web | A handoff document with open issues and next steps. |
-| **Interview practice** · Mock interview over Meet or Zoom | The app playing the call | Your project notes or Q&A for reply suggestions when a follow-up comes up. |
-
 ## Use it in a call
 
-1. Choose the spoken language and the subtitle language.
-2. Select **Choose audio source**, pick the app playing the call, and grant macOS audio access.
-3. Add PDFs with selectable text, Markdown, plain text, or folders under **References**. Use **Prompt** to adjust reply language, length, or style.
+1. **Set the languages.** Choose the language people are speaking and the one you want for subtitles.
+2. **Pick the audio source.** Select **Choose audio source**, pick the app playing the call, and grant macOS audio access.
+3. **Add your notes.** Under **References**, add text PDFs, Markdown, plain text, or folders.
 
-The globe menu changes the interface language. TalkCue supports English, Traditional Chinese, Japanese, Korean, Spanish, and French. The first use of a language may require a download. Selecting a browser may also capture audio from its other tabs.
+**Which audio source to pick**
 
-## Privacy
+- For a **Google Meet team sync**, pick the browser running Meet. Add project notes to check owners or dates.
+- For a **Zoom client Q&A**, pick Zoom Workplace. Add a product FAQ to refer to when questions come up.
+- For a **Microsoft Teams handoff**, pick Teams. Add a handoff document to check open issues and next steps.
+- For a **mock interview**, pick the app playing the call. Add project notes or a question bank to practice follow-ups.
 
-Captions, translation, document matching, and AI replies run on your Mac. TalkCue displays replies for you to review and keeps your selected paths and prompt in local settings. Use it in calls where live assistance is allowed.
+For Zoom or Teams on the web, choose your browser. TalkCue may also hear audio from other tabs in that browser.
 
-[Privacy and security](SECURITY.md) · [Build and release notes](RELEASING.md)
+## Try it in a minute
+
+Set the input language to English and type **What is the goal of the pilot?** at the bottom of the app. TalkCue will show the built-in answer.
+
+<details>
+<summary>Try reply suggestions with sample documents</summary>
+
+Add one of these files under **References → Add documents…**, then type the question.
+
+- Add the [Orion meeting notes](Examples/orion-meeting.md) and ask **Who owns the Orion rollout, and what still needs approval?**
+- Add the [fictional project profile](Examples/sample-profile.txt) and ask **How did you test the Cedar barcode scanner?**
+
+AI drafting requires Apple Intelligence. Use **Prompt** to change the reply language, length, or style.
+
+</details>
+
+## Languages and privacy
+
+- **Supported languages** include English, Traditional Chinese, Japanese, Korean, Spanish, and French. Use the globe menu to change the interface language. macOS may download language assets on first use.
+- Your captions, translation, document matching, and AI replies run on your Mac. Suggestions appear in TalkCue for you to review. Use it where live assistance is allowed.
+
+[Privacy and security](SECURITY.md) · [Build and release](RELEASING.md)
