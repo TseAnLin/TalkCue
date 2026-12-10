@@ -51,6 +51,15 @@ Keep the input language set to English. Type a question at the bottom.
 
 Add sample files under **References → Add documents…**. Enable Apple Intelligence to try AI-generated replies.
 
+## Where to use TalkCue
+
+| Scenario | Audio source | What to bring |
+| --- | --- | --- |
+| **Google Meet** · Weekly call with an overseas team | The browser running Meet, such as Chrome | Project notes so you can check who owns a task or when it’s due. |
+| **Zoom** · Client demo or Q&A | Zoom Workplace, or the browser if you joined on the web | A product FAQ to help answer questions about features or pricing. |
+| **Microsoft Teams** · Project handoff | Microsoft Teams, or the browser if you joined on the web | A handoff document with open issues and next steps. |
+| **Interview practice** · Mock interview over Meet or Zoom | The app playing the call | Your project notes or Q&A for reply suggestions when a follow-up comes up. |
+
 ## Use it in a call
 
 1. Choose the spoken language and the subtitle language.
