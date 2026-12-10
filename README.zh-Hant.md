@@ -1,38 +1,65 @@
 # TalkCue
-[English](README.md) · [測試範例](Examples/)
 
-外語會議中，左側看即時字幕，右側看根據自己準備的資料擬出的回覆。也能用同一套流程練習外文面試。回答只顯示在你的 Mac，由你決定怎麼說。
+外語開會或練習面試時，即時看字幕和翻譯，也能用自己準備的文件或題庫取得回覆建議。
 
-**支援 M 系列 Mac、macOS 27 以上。** 介面、語音與字幕可選繁中、英文、日文、韓文、西班牙文和法文。AI 擬答需有可用的 Apple Intelligence。第一次使用某個語言時，macOS 可能需要下載模型。即使 AI 沒就緒，仍可輸入問題測試題庫。
+**需要 Apple Silicon（M 系列）Mac 與 macOS 27 以上。**
 
-## 兩種安裝方式
+[下載預覽版 DMG](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [English](README.md)
 
-**下載 DMG。** 到 [TalkCue 2.5 預覽版下載頁](https://github.com/TseAnLin/TalkCue/releases/tag/v2.5.0-preview.1)，展開 **Assets**，下載 `TalkCue-2.5-arm64-preview.dmg`。打開後把 TalkCue 拖到「應用程式」。這版使用本機簽章，尚未經 Apple 公證。如果 macOS 擋下，請保留安全設定，改用下方的原始碼安裝方式。
+## 安裝
 
-**交給 AI agent 安裝。** 把下面這段貼給能操作這台 Mac 終端機的工具，例如 Codex、Claude Code 或 Cursor。這種方式需要完整 Xcode 和相容的 macOS 27 SDK。
+### 下載 DMG
 
-```text
-請在這台 Mac 安裝 TalkCue。從 https://github.com/TseAnLin/TalkCue.git 下載 tag v2.5.0-preview.1 到新資料夾，或使用我已開啟的 TalkCue 原始碼資料夾。保留現有修改。
-先確認這台是 Apple Silicon、macOS 27 以上，並已安裝有相容 SDK 的完整 Xcode。缺少條件或需要我接受 Apple 授權時，請停下來告訴我。
-先讀 build.zsh 和 scripts/install.zsh，再從專案根目錄執行 zsh scripts/install.zsh。
-確認指令成功，並執行 codesign --verify --strict "$HOME/Applications/TalkCue.app"。確認 App 已開啟，告訴我安裝位置。
-不要用 sudo、修改 Gatekeeper、移除隔離標記、代為授予音訊權限，或上傳我的檔案。
+1. 打開 DMG，把 **TalkCue** 拖進「應用程式」。
+2. 從「應用程式」開啟 **TalkCue**。
+
+> **預覽版尚未經 Apple 公證。** macOS 可能會擋下第一次開啟。確認信任下載來源後，先嘗試開啟一次，再到「系統設定 → 隱私權與安全性」點「強制打開」。如果沒有這個選項，可以改用原始碼安裝。 [Apple 支援](https://support.apple.com/zh-tw/102445)
+
+### 從原始碼安裝
+
+先安裝包含 macOS 27 SDK 的完整 Xcode。下載並解壓縮 [原始碼](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip)，再從專案資料夾執行下方指令。
+
+```sh
+zsh scripts/install.zsh
 ```
 
-## 一分鐘測試，不用開會
+腳本會將 TalkCue 裝到 `~/Applications/TalkCue.app` 並開啟。
 
-保留英文輸入，在下方文字欄貼上問題。範例資料都是虛構的，可從 DMG 的 **Examples** 資料夾或上方「測試範例」取得。
+<details>
+<summary>複製給 AI agent 的安裝指令</summary>
 
-| 情境 | 操作 | 預期看到 |
-|---|---|---|
-| 題庫 | 直接問 **What is the goal of the pilot?** | 題庫原答提到先測試預約表單是否好用。 |
-| 跨國會議 | 從「參考資料 → 加入文件…」選 [orion-meeting.md](Examples/orion-meeting.md)，問 **Who owns the Orion rollout, and what still needs approval?** | Maya 負責，仍待財務核准。 |
-| 外文面試 | 加入 [sample-profile.txt](Examples/sample-profile.txt)，問 **How did you test the Cedar barcode scanner?** | 回覆應提到用裝箱單核對掃描結果。 |
+```text
+請在這台 Mac 安裝 TalkCue。使用已開啟的原始碼資料夾，
+或下載 https://github.com/TseAnLin/TalkCue.git 的 v2.5.0-preview.1。
+先確認是 Apple Silicon、macOS 27 以上，且有含 macOS 27 SDK 的完整 Xcode。
+查看 build.zsh 和 scripts/install.zsh，再執行 zsh scripts/install.zsh。
+確認 App 能開啟，並告訴我安裝位置。保留 macOS 安全設定，權限提示由我操作。
+```
 
-要聽實際對話時，選對方說的語言、字幕語言，再按「選擇音源 App」。選 Chrome 等瀏覽器時，其他分頁播放的聲音也可能被聽到。右上角地球圖示可單獨更換介面語言。
+</details>
 
-## 自己的資料怎麼用
+## 一分鐘試用
 
-支援有文字層的 PDF、Markdown、UTF-8 純文字，以及多個資料夾。建議只選這場會議會用的文件。「提示詞」可指定回覆長度和語言。信心分數反映資料與問題的吻合程度，重要的數字、承諾和個人經歷請自行核對。
+輸入語言選英文，在畫面下方貼上問題。
 
-音訊、文件比對與 AI 擬答都在本機處理。App 會記住來源路徑、自訂提示詞與設定。停止聆聽後，畫面仍保留最近字幕和回答，關閉 App 即可清除畫面。實際會議或面試中使用時，請先確認參與者同意及主辦方規定。
+| 想試什麼 | 貼上這個問題 |
+| --- | --- |
+| **內建題庫** | What is the goal of the pilot? |
+| **跨國會議** · 加入 [Orion 會議筆記](Examples/orion-meeting.md) | Who owns the Orion rollout, and what still needs approval? |
+| **外文面試** · 加入 [虛構專案資料](Examples/sample-profile.txt) | How did you test the Cedar barcode scanner? |
+
+從「參考資料 → 加入文件…」匯入範例。開啟 Apple Intelligence 即可試用 AI 擬答。
+
+## 在通話中使用
+
+1. 選對方說的語言和字幕語言。
+2. 按「選擇音源 App」，選播放通話的 App，並允許 macOS 擷取音訊。
+3. 從「參考資料」加入可選取文字的 PDF、Markdown、純文字檔或資料夾。用「提示詞」調整回覆的語言、長度或風格。
+
+右上角地球圖示可切換介面語言。支援繁中、英文、日文、韓文、西班牙文和法文，首次使用某語言時可能需要下載語言資源。選瀏覽器當音源時，也可能收到其他分頁的聲音。
+
+## 隱私
+
+字幕、翻譯、文件比對和 AI 回覆都在 Mac 上處理。回覆顯示在畫面上供你參考，文件路徑與提示詞會存在本機設定。請在允許使用即時輔助的通話中使用。
+
+[隱私與安全](SECURITY.md) · [建置與發布說明](RELEASING.md)
