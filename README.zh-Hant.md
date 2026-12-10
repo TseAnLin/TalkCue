@@ -2,23 +2,15 @@
 
 在 Mac 上看外語通話的即時字幕和翻譯。加入筆記或題庫，就能在被問到時參考回覆建議。
 
-**[下載 macOS 預覽版（DMG）](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg)** · [English](README.md)
+**[使用 AI agent 安裝](#使用-ai-agent-安裝)** · [下載 macOS 預覽版（DMG）](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [English](README.md)
 
 適用於搭載 M 系列晶片、執行 macOS 27 以上的 Mac。
 
 ## 安裝
 
-打開 DMG，把 **TalkCue** 拖進「應用程式」，再從那裡開啟。
+### 使用 AI agent 安裝
 
-> [!NOTE]
-> **這版尚未經 Apple 公證。** 如果 macOS 擋下首次開啟，請先確認下載來源，再依 Apple 的指引操作。 [Apple 開啟指引](https://support.apple.com/zh-tw/102445)
-
-<details>
-<summary>從原始碼安裝（終端機或 AI agent）</summary>
-
-需要含 macOS 27 SDK 的完整 Xcode。解壓縮 [原始碼 ZIP](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip)，在專案資料夾執行 `zsh scripts/install.zsh`。腳本會安裝並開啟 `~/Applications/TalkCue.app`。
-
-也可以把下面這段貼給能在這台 Mac 執行指令的 AI agent。
+把下方指令貼到這台 Mac 上的 Claude Code、Codex 或 Cursor，就能請它下載並安裝 TalkCue。從原始碼安裝需要含 macOS 27 SDK 的完整 Xcode。
 
 ```text
 請在這台 Mac 安裝 TalkCue。使用目前開啟的原始碼資料夾，
@@ -27,6 +19,18 @@
 先閱讀 build.zsh 和 scripts/install.zsh，再執行 zsh scripts/install.zsh。
 確認 App 能開啟，並告訴我安裝位置。保留現有的 macOS 安全設定，權限提示由我處理。
 ```
+
+### 下載 DMG 安裝
+
+打開 DMG，把 **TalkCue** 拖進「應用程式」，再從那裡開啟。
+
+> [!NOTE]
+> **這版尚未經 Apple 公證。** 如果 macOS 擋下首次開啟，請先確認下載來源，再依 Apple 的指引操作。 [Apple 開啟指引](https://support.apple.com/zh-tw/102445)
+
+<details>
+<summary>用終端機自行安裝</summary>
+
+先安裝含 macOS 27 SDK 的完整 Xcode，再解壓縮 [原始碼 ZIP](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip)。在專案資料夾執行 `zsh scripts/install.zsh`，腳本會安裝並開啟 `~/Applications/TalkCue.app`。
 
 </details>
 

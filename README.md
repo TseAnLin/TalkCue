@@ -2,23 +2,15 @@
 
 Read live captions and translations during calls on your Mac. Bring your own notes or Q&A for reply suggestions.
 
-**[Download the macOS preview (DMG)](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg)** · [繁體中文](README.zh-Hant.md)
+**[Install with a coding agent](#install-with-a-coding-agent)** · [Download the macOS preview (DMG)](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-arm64-preview.dmg) · [繁體中文](README.zh-Hant.md)
 
 Requires an Apple Silicon Mac (M series) with macOS 27 or later.
 
 ## Install
 
-Open the DMG, drag **TalkCue** to **Applications**, and open it from there.
+### Install with a coding agent
 
-> [!NOTE]
-> **Unnotarized preview.** If macOS blocks the first launch, verify where you downloaded it and follow Apple’s instructions. [Apple Support](https://support.apple.com/en-us/102445)
-
-<details>
-<summary>Install from source with Terminal or a coding agent</summary>
-
-Install full Xcode with the macOS 27 SDK. Unzip the [source ZIP](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip) and run `zsh scripts/install.zsh` from the project folder. The script installs and opens `~/Applications/TalkCue.app`.
-
-Or paste this into a coding agent that can run commands on your Mac.
+Copy the prompt below into Claude Code, Codex, or Cursor on your Mac. Building from source requires full Xcode with the macOS 27 SDK.
 
 ```text
 Install TalkCue on this Mac using the current source folder, or clone
@@ -28,6 +20,18 @@ Read build.zsh and scripts/install.zsh, then run zsh scripts/install.zsh.
 Verify the installed app opens and tell me where it is. Keep macOS
 security settings as they are and let me handle permission prompts.
 ```
+
+### Install from the DMG
+
+Open the DMG, drag **TalkCue** to **Applications**, and open it from there.
+
+> [!NOTE]
+> **Unnotarized preview.** If macOS blocks the first launch, verify where you downloaded it and follow Apple’s instructions. [Apple Support](https://support.apple.com/en-us/102445)
+
+<details>
+<summary>Build manually in Terminal</summary>
+
+Unzip the [source ZIP](https://github.com/TseAnLin/TalkCue/releases/download/v2.5.0-preview.1/TalkCue-2.5-source.zip). With full Xcode and the macOS 27 SDK installed, run `zsh scripts/install.zsh` from the project folder. The script installs and opens `~/Applications/TalkCue.app`.
 
 </details>
 
