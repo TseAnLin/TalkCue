@@ -1,0 +1,2 @@
+Fictional practice profile
+I built a Cedar barcode scanner for warehouse staff. I compared its readings against packing slips to check that each scanned item matched its shipment.

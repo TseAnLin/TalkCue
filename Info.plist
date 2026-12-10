@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleName</key>
+	<string>TalkCue</string>
+	<key>CFBundleExecutable</key>
+	<string>InterviewCue</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.talkcue.desktop</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.5</string>
+	<key>CFBundleVersion</key>
+	<string>16</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>27.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>聆聽你選擇的 App，在本機產生對話字幕及翻譯。</string>
+	<key>CFBundleDisplayName</key>
+	<string>TalkCue</string>
+	<key>CFBundleIconFile</key>
+	<string>Phrasefold</string>
+</dict>
+</plist>
